@@ -1,165 +1,89 @@
 <p align="center">
-  <img src="https://vercel.app"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4CA1AF&height=260&section=header&text=Pallavi%20Pawar&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full%20Stack%20%26%20Frontend%20Developer%20%7C%20Business%20Analytics&descAlignY=58&descSize=20"/>
 </p>
 
 <p align="center">
-  <img src="https://herokuapp.com"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Rajdhani&size=30&duration=3000&color=00E0FF&center=true&vCenter=true&width=780&lines=Software+Engineer+(3+Years+Experience);React.js+%7C+TypeScript+%7C+Redux+Toolkit+Developer;Python+(FastAPI)+%26+PostgreSQL+Full+Stack+Builder;Dashboard+UI+Engineer+%26+Business+Analytics"/>
 </p>
+
+---
 
 <p align="center">
   <a href="https://operational-dashboard-sigma.vercel.app" target="_blank">
-    <img src="https://shields.io" alt="Live Portfolio"/>
-  </a>
-  <a href="https://www.linkedin.com/in/pallavi-pawar-04154323b" target="_blank">
-    <img src="https://shields.io" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/Live-Portfolio-00E0FF?style=for-the-badge&logo=vercel&logoColor=black"/>
   </a>
   <a href="mailto:pallavip4701@gmail.com">
-    <img src="https://shields.io" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/>
   </a>
-  <img src="https://komarev.com" alt="Profile Views"/>
+  <a href="https://www.linkedin.com/in/pallavi-pawar-04154323b" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="https://github.com/pallavip4701" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Portfolio-black?style=for-the-badge&logo=github"/>
+  </a>
 </p>
 
 ---
 
-### 👩‍💻 About Me
+# 👩‍💻 About Me
 
-- 💻 **Software Engineer** with **3 years of experience** building scalable enterprise web applications and real-time monitoring systems.
-- 🚀 Specializing in **React.js, TypeScript, Redux Toolkit, and Python (FastAPI)** to deliver high-performance, data-driven dashboards.
-- 🗺️ Experienced in **geospatial asset tracking, custom geofencing, real-time telemetry alerts, and Role-Based Access Control (RBAC)**.
-- 🎓 Combining technical engineering (**B.E. Computer Engineering**) with strategic data insights (**MBA in Business Analytics**).
-- 📍 Based in **Pune, Maharashtra, India** | Open to enterprise Full Stack & Frontend Software Engineering opportunities.
+💻 **Software Engineer** with **3 years of experience** building scalable enterprise web apps and telemetry dashboards  
+🚀 Core Stack: **React.js, TypeScript, Redux Toolkit, Python (FastAPI), and PostgreSQL**  
+🗺️ Focus: Geospatial tracking, geofencing, real-time alerts, and RBAC  
+🧠 **MBA in Business Analytics** & **B.E. in Computer Engineering** | Pune, India  
 
 ---
 
-### 🛠️ Tech Stack & Tools
+# 🚀 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev" alt="Tech Stack Icons"/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,redux,python,fastapi,nodejs,postgres,docker,git,github,postman,vite,vscode,figma"/>
 </p>
 
-<div align="center">
-
-| Category | Technologies & Competencies |
-| :--- | :--- |
-| **Frontend & UI** | `React.js` • `Next.js` • `TypeScript` • `JavaScript (ES6+)` • `HTML5` • `CSS3` • `Tailwind CSS` • `Chart.js` |
-| **State & Optimization** | `Redux Toolkit` • `Context API` • `React Hooks` • `Component Memoization` • `Code-Splitting` • `Lazy Loading` |
-| **Backend & Databases** | `Python` • `FastAPI` • `Node.js` • `REST APIs` • `PostgreSQL` • `SQL` |
-| **DevOps & Platforms** | `Docker` • `Git` • `GitHub` • `Postman` • `Vite` • `ServiceNow` • `Power BI` |
-| **Domain Expertise** | `Real-Time Dashboards` • `Geospatial Mapping` • `Geofencing` • `RBAC` • `Business Analytics` |
-
-</div>
+### Analytics & Enterprise Tools
+`Python (FastAPI)` • `PostgreSQL` • `Docker` • `Power BI` • `Chart.js` • `ServiceNow`
 
 ---
 
-### 🌟 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📊 Operational Analytics Dashboard</h3>
-      <p>
-        <a href="https://operational-dashboard-sigma.vercel.app" target="_blank">
-          <img src="https://shields.io" alt="Live Demo"/>
-        </a>
-        <a href="https://github.com" target="_blank">
-          <img src="https://shields.io" alt="GitHub Repo"/>
-        </a>
-      </p>
-      <p>Real-time operational monitoring interface built to track system KPIs, alerts, and asset performance metrics.</p>
-      <ul>
-        <li>Interactive KPI summary cards & dynamic charts</li>
-        <li>Multi-criteria filtering & sorting across data tables</li>
-        <li>Optimized rendering using React Hooks & memoization</li>
-      </ul>
-      <p><b>Stack:</b> <code>React.js</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Chart.js</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛰️ Defense C2 Asset Tracking System</h3>
-      <p>
-        <img src="https://shields.io" alt="Enterprise System"/>
-      </p>
-      <p>Centralized Command & Control (C2) situational awareness platform for live defense asset telemetry and tracking.</p>
-      <ul>
-        <li>Live geospatial map plotting & custom geofencing zones</li>
-        <li>Automated real-time alerts for perimeter breaches</li>
-        <li>FastAPI + PostgreSQL ingestion for GPS route history</li>
-      </ul>
-      <p><b>Stack:</b> <code>React.js</code> <code>TypeScript</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Docker</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💰 FinMate – Personal Finance Platform</h3>
-      <p>
-        <a href="https://github.com" target="_blank">
-          <img src="https://shields.io" alt="GitHub Repo"/>
-        </a>
-      </p>
-      <p>Full-stack expense tracking and personal finance management dashboard with interactive spending analytics.</p>
-      <ul>
-        <li>Categorized expense tracking & budget insights</li>
-        <li>RESTful API integration with PostgreSQL persistence</li>
-        <li>Responsive modern UI built with reusable components</li>
-      </ul>
-      <p><b>Stack:</b> <code>React.js</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>FastAPI</code> <code>PostgreSQL</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📈 Mission Operations & Cricket BI</h3>
-      <p>
-        <a href="https://github.com" target="_blank">
-          <img src="https://shields.io" alt="Power BI"/>
-        </a>
-      </p>
-      <p>Business Intelligence & KPI analytics dashboards transforming raw operational and sports datasets into decisions.</p>
-      <ul>
-        <li>Custom DAX measures & relational data modeling</li>
-        <li>Interactive drill-down reports for SLA & KPI tracking</li>
-        <li>Data cleaning & transformation using Python and SQL</li>
-      </ul>
-      <p><b>Stack:</b> <code>Power BI</code> <code>SQL</code> <code>Python</code> <code>DAX</code> <code>Excel</code></p>
-    </td>
-  </tr>
-</table>
-
----
-
-### 💼 Professional Experience
-
-#### **Software Engineer (Associate Software Developer)** | *Dynasoft Applied Systems Pvt. Ltd.*
-`Jul 2024 – Present` | *Pune, Maharashtra, India*
-- Engineered real-time **Command & Control (C2)** monitoring dashboards using **React.js, TypeScript, and Redux Toolkit** to track live defense asset locations, readiness status, and operational telemetry.
-- Developed interactive geospatial map views with custom **geofencing zones** and automated real-time alerts for perimeter breaches.
-- Integrated frontend modules with **Python (FastAPI)** REST APIs and **PostgreSQL** databases to display live operational data and historical tracking logs.
-- Improved UI rendering performance by **20%** on data-heavy dashboards using React memoization, component decomposition, and code-splitting.
-- Built a reusable, role-based UI component library across enterprise modules, reducing feature development effort by **25%**.
-- Containerized frontend and backend services using **Docker** for consistent deployments across environments.
-
-#### **Full Stack Developer Trainee** | *Fynd Academy*
-`Dec 2023 – Jun 2024` | *Remote*
-- Developed full-stack web applications using **React.js and Node.js** with RESTful API integrations and responsive UI layouts.
-- Implemented dynamic state updates and modular frontend workflows, delivering end-to-end features across client and server layers.
-
----
-
-### 🎓 Education & Certifications
-
-| Degree / Qualification | Institution / University | Year | Score |
-| :--- | :--- | :---: | :---: |
-| **MBA – Business Analytics** | Savitribai Phule Pune University, Pune | 2025 | **7.60 CGPA** |
-| **B.E. – Computer Engineering** | Savitribai Phule Pune University, Pune | 2023 | **9.20 CGPA** |
-| **Diploma – Computer Technology** | MSBTE, Maharashtra | 2020 | **95.65%** |
-
-**Certifications:** `Postman API Fundamentals Student Expert (Postman)` • `SQL Intermediate Certification (HackerRank)` • `ServiceNow UI Overview – Yokohama (ServiceNow)` • `Responsive Web Design (freeCodeCamp)`
-
----
-
-### 📊 GitHub Analytics
+# 📊 GitHub Analytics
 
 <p align="center">
-  <img height="165em" src="https://vercel.app" alt="GitHub Stats"/>
-  <img height="165em" src="https://vercel.app" alt="Top Languages"/>
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=pallavip4701&show_icons=true&theme=tokyonight&border_radius=15"/>
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pallavip4701&layout=compact&theme=tokyonight&border_radius=15"/>
 </p>
 
+---
+
+# 🌟 Featured Projects
+
+* **Operational Analytics Dashboard** (`React.js`, `TypeScript`, `Tailwind CSS`, `Chart.js`) – Real-time KPI and telemetry monitoring interface. [Live Demo](https://operational-dashboard-sigma.vercel.app) | [GitHub](https://github.com/pallavip4701/Operational-Dashboard)
+* **Defense C2 Asset Tracking System** (`React.js`, `TypeScript`, `FastAPI`, `PostgreSQL`, `Docker`) – Command & control platform with geospatial mapping and custom geofencing.
+* **FinMate – Personal Finance Dashboard** (`React.js`, `TypeScript`, `Tailwind CSS`, `FastAPI`, `PostgreSQL`) – Full-stack expense tracking platform. [GitHub](https://github.com/pallavip4701/Finmate)
+* **Mission Operations & Cricket BI** (`Power BI`, `SQL`, `Python`, `Excel`) – Interactive DAX-driven business intelligence dashboards. [Power BI](https://github.com/pallavip4701/Cricket-Best-11-dashboard)
+
+---
+
+# 💼 Professional Experience
+
+### Software Engineer | Dynasoft Applied Systems Pvt. Ltd. (Pune, India) — *Jul 2024 – Present*
+* Engineered real-time Command & Control (C2) monitoring dashboards using **React.js, TypeScript, and Redux Toolkit**.
+* Built geospatial map views with custom geofencing and automated alerts integrated with **Python (FastAPI)** and **PostgreSQL**.
+* Optimized dashboard UI rendering performance by 20% and containerized services using **Docker**.
+
+### Full Stack Developer Trainee | Fynd Academy (Remote) — *Dec 2023 – Jun 2024*
+* Built full-stack web applications with **React.js and Node.js** featuring RESTful APIs and responsive layouts.
+
+---
+
+# 🎓 Education & Certifications
+
+* **MBA – Business Analytics:** Savitribai Phule Pune University (2025) — *7.60 CGPA*
+* **B.E. – Computer Engineering:** Savitribai Phule Pune University (2023) — *9.20 CGPA*
+* **Diploma – Computer Technology:** MSBTE (2020) — *95.65%*
+* **Certifications:** Postman API Fundamentals Student Expert, HackerRank SQL Intermediate, ServiceNow UI Overview, freeCodeCamp Responsive Web Design.
+
+---
+
 <p align="center">
-  <img src="https://vercel.app"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4CA1AF&height=120&section=footer"/>
 </p>
